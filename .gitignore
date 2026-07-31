@@ -1,0 +1,33 @@
+# 의존성 · 빌드 산출물
+node_modules/
+.next/
+.vercel/
+dist/
+build/
+
+# 환경변수 (publishable key 는 index.html 에 있고, 비밀값은 애초에 두지 않는다)
+.env
+.env.*
+!.env.example
+
+# 로컬 검증 도구와 로그
+tools/
+*.log
+shots/
+
+# 에디터 설정 (MCP 서버 설정에 개인 토큰이 들어갈 수 있어 올리지 않는다)
+.kiro/
+
+# 제출용 압축 파일
+*.zip
+
+# 원본 시안 (용량이 크고 배포에 쓰이지 않는다)
+시안이미지/
+
+# OS · 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
